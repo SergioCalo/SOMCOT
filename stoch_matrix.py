@@ -1,7 +1,7 @@
 
 import numpy as np
 import time
-from stoch import generate_replay_buffer
+from utils import generate_replay_buffer
 
 def discounted_transition_occupancy(initial_distribution, transition_kernel, gamma):
     n_states = len(initial_distribution)
